@@ -3,8 +3,9 @@ home: true
 heroImage: https://i.loli.net/2019/08/08/5ceZJrGxLk8Shug.png
 heroText: Nexmoe
 tagline: 🔥 A more special blog theme
-actionText: Get started →
-actionLink: /en/hexo/
+actions:
+  - text: Get started →
+    link: /en/Hexo/
 features:
 - title: Shadow
   details: 

@@ -1,10 +1,27 @@
 {
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.0"
+  },
   "scripts": {
+    "build": "vuepress build",
     "deploy": "bash deploy.sh"
   },
   "devDependencies": {
-    "@vuepress/plugin-pwa": "^1.0.1",
-    "vuepress": "^1.0.3"
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "@vuepress/plugin-search": "2.0.0-rc.144",
+    "@vuepress/theme-classic": "2.0.0-rc.144",
+    "domutils": "file:./compat/domutils",
+    "sass-embedded": "1.109.0",
+    "vue": "3.5.48",
+    "vuepress": "2.0.0-rc.33"
   },
-  "dependencies": {}
+  "overrides": {
+    "cheerio": {
+      "css-what": "8.1.0",
+      "domutils": "$domutils",
+      "parse5": "8.1.1"
+    }
+  }
 }
