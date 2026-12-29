@@ -29,7 +29,10 @@
     <% } %>
   </div>
   <article>
-    <%- page.content %>
+    <%- page.content.replace(/<!--\s*toc\s*-->/i, () => toc(page.content, {
+      max_depth: config.toc.maxdepth,
+      list_number: false
+    })) %>
   </article>
   <% if (!page.reprint){ %>
     <%- partial('_partial/copyright') %>

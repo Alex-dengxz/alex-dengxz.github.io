@@ -3,6 +3,7 @@ layout: 快速搭建一个基于github+hexo的博客
 title: 快速搭建一个基于github+hexo的博客
 date: 2019-09-19 19:29:59
 categories: 博客
+legacy_anchors: true
 tags: [博客,编程]
 cover: https://i.loli.net/2020/12/01/26gELlfvQ1MjAts.jpg
 ---
@@ -67,7 +68,7 @@ npm install
 
 现在，在你的 *~/* 目录下就多了一个 *XXX.github.io* 的文件夹了，这个目录中就装着你关于个人主页的配置。
 
-[查看目录结构]({% post_path '快速搭建一个基于github与hexo的博客' %}#73-主题配置)
+[查看目录结构](#7-3-主题配置)
 
 ### 3.2 第一次生成静态页面
 
@@ -337,7 +338,7 @@ npm install hexo-deployer-git
 
 在你完成上述操作并更新一次后，你会发现：你无法通过你的域名访问你的博客了，这是怎么回事？
 
-原来，在你更新后，GitHub Pages 解除了和域名的绑定，你当然可以每次更新后都重复[4.4 绑定域名](#44-开启github-page-及绑定域名)的操作，但是这样太过沙雕。
+原来，在你更新后，GitHub Pages 解除了和域名的绑定，你当然可以每次更新后都重复[4.4 绑定域名](#4-4-开启github-page-及绑定域名)的操作，但是这样太过沙雕。
 
 想要一次解决，只需要在 *~/XXX.github.io/source/* 中添加一个名字为 *CNAME* 的文档，内容为你的域名地址就好了。
 

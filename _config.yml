@@ -27,6 +27,8 @@ category_dir: categories
 code_dir: downloads/code
 i18n_dir: :lang
 skip_render:
+ignore:
+  - "**/themes/nexmoe/WIKI/**"
 
 # Writing
 new_post_name: :title.md # File name of new posts
@@ -38,11 +40,9 @@ render_drafts: false
 post_asset_folder: false
 relative_link: false
 future: true
-highlight:
-  enable: false
-  line_number: true
-  auto_detect: false
-  tab_replace:
+syntax_highlighter: # Nexmoe runs highlight.js in the browser
+marked:
+  modifyAnchors: 1
   
 # Home page setting
 # path: Root path for your blogs index page. (default = '')
