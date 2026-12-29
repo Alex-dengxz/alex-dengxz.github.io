@@ -378,6 +378,7 @@ body {
   background-color: #b4b4ff;
 }
 #nexmoe-content .nexmoe-post .nexmoe-post-copyright {
+  overflow-wrap: anywhere;
   margin-bottom: 20px;
   border-radius: 6px;
   padding: 20px;
@@ -723,6 +724,10 @@ article ul,
 article ol {
   padding: 0 0 0 2em;
   margin-top: 0;
+}
+article .toc,
+article .toc-child {
+  list-style-type: disc;
 }
 article ul .mdui-checkbox {
   padding-left: 22px;
