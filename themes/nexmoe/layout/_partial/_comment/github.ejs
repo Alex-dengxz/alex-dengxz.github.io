@@ -1,0 +1,6 @@
+<% const comments = theme.github_comments;
+   const issue = comments.issues[page.source];
+   const base = 'https://github.com/' + comments.repository + '/issues';
+   const link = issue ? base + '/' + issue : base + '?q=' + encodeURIComponent('is:issue ' + page.title);
+%>
+<a href="<%= link %>" target="_blank" rel="noopener noreferrer">在 GitHub 查看或发表评论 ↗</a>

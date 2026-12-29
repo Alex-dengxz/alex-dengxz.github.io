@@ -6,5 +6,5 @@ permalink: PY.html
 ---
 
 - [![CiYou](https://ciyou.me/images/avatar.jpg)](https://ciyou.me/ "CiYou")
-- [![kevincible](https://kvcb.me/images/avatar.jpg)](https://kvcb.me/ "kevincible")
+- [![kevincible](https://avatars.githubusercontent.com/u/18746954?s=160)](https://kvcb.me/ "kevincible")
 
